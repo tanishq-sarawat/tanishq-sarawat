@@ -2,14 +2,6 @@
 <h1 align="center">Hi 👋, I'm Tanishq Sarawat</h1>
 <h3 align="center">Backend Developer • Competitive Programmer • Systems Enthusiast</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Java%20Backend%20Developer;Codeforces%20Specialist;DSA%20Focused;Building%20Scalable%20Systems&center=true&width=600&height=45">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tanishq-sarawat&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
 ---
 
 ## 🚀 About Me
@@ -23,19 +15,19 @@
 ## 🧠 Competitive Programming
 
 <p align="center">
-  <a href="https://codeforces.com/profile/YOUR_HANDLE">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=YOUR_HANDLE&theme=tokyonight" />
+  <a href="https://codeforces.com/profile/tanishq_sarawat">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=tanishq_sarawat&theme=tokyonight" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/YOUR_HANDLE">
-    <img src="https://leetcard.jacoblin.cool/YOUR_HANDLE?theme=dark&font=baloo&ext=contest" />
+  <a href="https://leetcode.com/u/tanishq_sarawat/">
+    <img src="https://leetcard.jacoblin.cool/tanishq_sarawat?theme=dark&font=baloo&ext=contest" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://codechef.com/users/YOUR_HANDLE">
+  <a href="https://www.codechef.com/users/t_sarawat">
     <img src="https://img.shields.io/badge/CodeChef-2★_Rated-brown?style=for-the-badge&logo=codechef" />
   </a>
 </p>
